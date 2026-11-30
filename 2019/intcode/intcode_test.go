@@ -179,7 +179,7 @@ func TestRun(t *testing.T) {
 		}
 
 		if !reflect.DeepEqual(test.output, output) {
-			t.Errorf("unexpected output for program '%s': expected %q, got %q", test.name, test.output, output)
+			t.Errorf("unexpected output for program '%s': expected %v, got %v", test.name, test.output, output)
 		}
 	}
 }
@@ -305,7 +305,7 @@ func TestMoreOps(t *testing.T) {
 		}
 
 		if !reflect.DeepEqual(test.output, output) {
-			t.Errorf("unexpected output for program '%s': expected %q, got %q", test.name, test.output, output)
+			t.Errorf("unexpected output for program '%s': expected %v, got %v", test.name, test.output, output)
 		}
 	}
 }
@@ -389,7 +389,7 @@ func TestCompleteFeatures(t *testing.T) {
 		}
 
 		if !reflect.DeepEqual(test.output, output) {
-			t.Errorf("unexpected output for program '%s': expected %q, got %q", test.name, test.output, output)
+			t.Errorf("unexpected output for program '%s': expected %v, got %v", test.name, test.output, output)
 		}
 	}
 }
