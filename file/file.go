@@ -27,6 +27,9 @@ func ReadLines(filename string) ([]string, error) {
 	for scanner.Scan() {
 		lines = append(lines, scanner.Text())
 	}
+	if err = scanner.Err(); err != nil {
+		return lines, err
+	}
 
 	return lines, nil
 }
@@ -49,6 +52,9 @@ func ReadNumbers(filename string) ([]int, error) {
 		}
 
 		numbers = append(numbers, number)
+	}
+	if err = scanner.Err(); err != nil {
+		return numbers, nil
 	}
 
 	return numbers, nil
